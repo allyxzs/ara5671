@@ -1,0 +1,33 @@
+{
+ "n": 5671,
+ "name": "Child Safety at Home Organizer",
+ "function": "child safety at home organizer with cards, collections, records and shared responsibilities",
+ "palette": "#48bfe3",
+ "layout": "shield",
+ "port": 56710,
+ "defaults": [
+  24.0,
+  6.0,
+  2.0,
+  10.0
+ ],
+ "result": [
+  18.0,
+  1.8,
+  24.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (child safety checks at home)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"34\" r=\"14\" fill=\"none\" stroke=\"#48bfe3\" stroke-width=\"6\"/><path d=\"M28 102 q0-34 32-34 q32 0 32 34 M44 88 h32\" fill=\"none\" stroke=\"#48bfe3\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
